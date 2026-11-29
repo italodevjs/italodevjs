@@ -2,9 +2,15 @@
 
 Software developer based in Brazil. Interested in application security, deterministic systems and tools that make their assumptions visible.
 
-This portfolio follows four concrete problems: developing a photograph, reasoning about time, inspecting geometry and understanding certificate lifecycles. Each project runs without an account or paid backend.
+This portfolio follows five concrete problems: simulating electric vehicle systems, developing a photograph, reasoning about time, inspecting geometry and understanding certificate lifecycles. Each project runs without an account or paid backend.
 
 ## Selected work
+
+### VOLT OS
+
+An electric vehicle simulation prototype with 384 battery cell states, longitudinal dynamics, supervisory control and virtual telemetry.
+
+[Source](https://github.com/italodevjs/volt-os) · [Model](https://github.com/italodevjs/volt-os/blob/main/docs/model.md) · [Tests](https://github.com/italodevjs/volt-os/tree/main/tests)
 
 ### Working Print
 
