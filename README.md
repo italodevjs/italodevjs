@@ -2,7 +2,22 @@
 
 Software developer based in Brazil. Interested in application security, deterministic systems and tools that make their assumptions visible.
 
-This portfolio follows four concrete problems: developing a photograph, reasoning about time, inspecting geometry and understanding certificate lifecycles. Each project runs without an account or paid backend.
+My work spans full-stack product engineering and focused, browser-local engineering tools — from running a creator platform to developing photographs, reasoning about time, inspecting geometry and understanding certificate lifecycles.
+
+## Featured project
+
+### [Caliber](https://caliber.lol) — Creator platform
+
+**My flagship full-stack project.** A biolink platform that gives creators a personalized home for their online identity, with customizable profiles, social integrations, audio, analytics and premium features. Built and operated independently, from product design and frontend to database, payments, infrastructure and incident response.
+
+- **Product:** personalized profiles, creator dashboard, analytics, live social integrations and administration.
+- **Engineering:** Next.js, TypeScript, PostgreSQL, Supabase Auth and row-level security, Cloudflare Workers/R2 and Vercel.
+- **Infrastructure:** read-through media CDN, idempotent payment processing, automated tests and CI.
+- **Scale:** 310 registered profiles in the restored database (November 2026).
+
+[Visit Caliber](https://caliber.lol) · [Source and technical documentation](https://github.com/italodevjs/caliber)
+
+---
 
 ## Selected work
 
@@ -34,12 +49,10 @@ A public-certificate workbench with DER fingerprint deduplication, reproducible 
 
 TypeScript and JavaScript · Python · SQL · Luau
 
-Input validation, data structures, computational geometry, colour processing, reproducible tests and clear security boundaries. Browser-local execution is a deliberate choice for these tools: it avoids uploading files and keeps the demonstrations independent of a paid service.
+Input validation, data structures, computational geometry, colour processing, reproducible tests and clear security boundaries. Browser-local execution is a deliberate choice for the four standalone workbenches above: it avoids uploading files and keeps the demonstrations independent of a paid service.
 
 ## Project documentation
 
-Each repository documents its implementation, assumptions, tests and limitations, and includes exercises for understanding and extending the code. They are personal engineering projects, without claims of employment, academic admission or production adoption.
-
-**Earlier work:** Caliber, a previous biolink application, is offline. Its original database is unavailable; it is not presented as an active service.
+The standalone workbenches document their implementation, assumptions, tests and limitations, and include exercises for understanding and extending the code. Caliber documents its production architecture, security decisions and operational trade-offs.
 
 [caetanoitalo60@gmail.com](mailto:caetanoitalo60@gmail.com)
