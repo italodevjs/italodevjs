@@ -4,18 +4,15 @@ Software developer based in Brazil. Interested in application security, determin
 
 My work spans full-stack product engineering and focused, browser-local engineering tools — from running a creator platform to developing photographs, reasoning about time, inspecting geometry and understanding certificate lifecycles.
 
-## Featured project
+## Featured product
 
-### [Caliber](https://caliber.lol) — Creator platform
+### [Caliber](https://caliber.lol)
 
-**My flagship full-stack project.** A biolink platform that gives creators a personalized home for their online identity, with customizable profiles, social integrations, audio, analytics and premium features. Built and operated independently, from product design and frontend to database, payments, infrastructure and incident response.
+**My flagship product — a live, proprietary creator platform.** Caliber brings links, customizable profiles, social integrations, audio and analytics together in one personalized page.
 
-- **Product:** personalized profiles, creator dashboard, analytics, live social integrations and administration.
-- **Engineering:** Next.js, TypeScript, PostgreSQL, Supabase Auth and row-level security, Cloudflare Workers/R2 and Vercel.
-- **Infrastructure:** read-through media CDN, idempotent payment processing, automated tests and CI.
-- **Scale:** 310 registered profiles in the restored database (November 2026).
+Built and operated independently as a full-stack web product. Caliber is closed-source; its codebase is private and is not distributed as open-source software.
 
-[Visit Caliber](https://caliber.lol) · [Source and technical documentation](https://github.com/italodevjs/caliber)
+[Visit Caliber](https://caliber.lol)
 
 ---
 
@@ -53,6 +50,6 @@ Input validation, data structures, computational geometry, colour processing, re
 
 ## Project documentation
 
-The standalone workbenches document their implementation, assumptions, tests and limitations, and include exercises for understanding and extending the code. Caliber documents its production architecture, security decisions and operational trade-offs.
+The standalone workbenches document their implementation, assumptions, tests and limitations, and include exercises for understanding and extending the code. Caliber is a proprietary product with a private codebase.
 
 [caetanoitalo60@gmail.com](mailto:caetanoitalo60@gmail.com)
