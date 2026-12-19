@@ -2,19 +2,7 @@
 
 Software developer based in Brazil. Interested in application security, deterministic systems and tools that make their assumptions visible.
 
-My work spans full-stack product engineering and focused, browser-local engineering tools — from running a creator platform to developing photographs, reasoning about time, inspecting geometry and understanding certificate lifecycles.
-
-## Featured product
-
-### [Caliber](https://caliber.lol)
-
-**My flagship product — a live, proprietary creator platform.** Caliber brings links, customizable profiles, social integrations, audio and analytics together in one personalized page.
-
-Built and operated independently as a full-stack web product. Caliber is closed-source; its codebase is private and is not distributed as open-source software.
-
-[Visit Caliber](https://caliber.lol)
-
----
+My work spans full-stack product engineering and focused, browser-local engineering tools — from developing photographs, reasoning about time, inspecting geometry and understanding certificate lifecycles.
 
 ## Selected work
 
@@ -50,6 +38,10 @@ Input validation, data structures, computational geometry, colour processing, re
 
 ## Project documentation
 
-The standalone workbenches document their implementation, assumptions, tests and limitations, and include exercises for understanding and extending the code. Caliber is a proprietary product with a private codebase.
+The standalone workbenches document their implementation, assumptions, tests and limitations, and include exercises for understanding and extending the code.
+
+## In memoriam — Caliber
+
+A former independent project, now retired. Remembered for the experience, creativity and engineering behind it.
 
 [caetanoitalo60@gmail.com](mailto:caetanoitalo60@gmail.com)
